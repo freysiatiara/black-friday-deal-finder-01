@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScout — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="44 verified Black Friday 2026 deals, each price-checked on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Deal<span>Scout</span> &#9679; Black Friday 2026</div>
+    <p class="tagline">Real deals, checked today — with an honest verdict on each one.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search deals — try &quot;AirPods&quot; or &quot;OLED&quot;" aria-label="Search deals">
+    <label for="category">Category</label>
+    <select id="category" aria-label="Filter by category"></select>
+    <label for="store">Store</label>
+    <select id="store" aria-label="Filter by store"></select>
+    <label for="min-discount">Min. discount</label>
+    <select id="min-discount" aria-label="Filter by minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <label for="sort">Sort</label>
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Biggest discount first</option>
+      <option value="price">Lowest price first</option>
+      <option value="newlow">New lows first</option>
+    </select>
+  </div>
+  <p class="result-line" id="result-count"></p>
+  <div id="deal-list"></div>
+
+  <section class="note" aria-label="How we checked">
+    <h2>How we checked</h2>
+    <p>Every price on this page was read on <strong>27 November 2026</strong> at the named store or in a deals source that names the store. The sale price and the usual price are the ones those sources showed, and the discount is worked out from those two prices — so the maths always adds up.</p>
+    <p>Each deal carries a verdict. <strong>NEW LOW</strong> means the lowest price ever tracked for that product. <strong>STRONG PRICE</strong> means a real cut that is not a record. <strong>ROUTINE SALE</strong> means the “usual” price is rarely what shoppers actually pay, so the headline cut overstates the saving. We flag inflated list prices instead of hiding them.</p>
+    <p>Deal of the day: the Apple AirPods Pro 3 at $149 on Amazon — a $100 cut and an all-time low.</p>
+  </section>
+
+  <footer>
+    Prices were checked on 27 Nov 2026 and may change — always confirm the price at the store before you pay. DealScout is an independent deal finder; store names belong to their owners. Sale runs through Cyber Monday, 30 Nov 2026.
+  </footer>
+</main>
+</body>
+</html>
