@@ -17,6 +17,12 @@ if (!existsSync(join(here, 'app', 'index.html'))) {
   throw new Error('main.ts: app/index.html is missing — nothing to hand in');
 }
 
+// Guard: the deal data must be present too — without it the site renders
+// an empty finder, so fail fast here instead of handing in a hollow app.
+if (!existsSync(join(here, 'app', 'data.js'))) {
+  throw new Error('main.ts: app/data.js is missing — nothing to hand in');
+}
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'app'), join(out, 'app'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
