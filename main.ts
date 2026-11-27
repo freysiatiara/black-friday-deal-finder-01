@@ -11,6 +11,12 @@ import { buildDossier } from './vendor/makefun-frontend.ts';
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Guard: fail fast with a clear message if the site entry point is missing,
+// instead of copying a broken app/ and letting the dossier build fail later.
+if (!existsSync(join(here, 'app', 'index.html'))) {
+  throw new Error('main.ts: app/index.html is missing — nothing to hand in');
+}
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'app'), join(out, 'app'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
